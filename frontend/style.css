@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #edf3f9; color: #1f2937; }
+.container { max-width: 760px; margin: 48px auto; padding: 20px; }
+h1 { color: #174a7e; text-align: center; margin-bottom: 8px; }
+.subtitle { text-align: center; color: #64748b; margin-bottom: 28px; }
+.panel { background: white; padding: 24px; margin: 18px 0; border-radius: 12px; box-shadow: 0 4px 16px #17324d12; }
+h2 { color: #174a7e; margin-top: 0; }
+label { display: block; margin: 12px 0 6px; font-weight: 600; }
+input { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 7px; font-size: 16px; }
+button { margin-top: 16px; padding: 12px 22px; border: 0; border-radius: 7px; background: #174a7e; color: white; cursor: pointer; font-size: 16px; }
+button:hover { background: #10385f; }
+li { list-style: none; background: #e5f1fb; margin: 8px 0; padding: 12px; border-radius: 7px; }
+#studentList { padding: 0; }
+#message { min-height: 20px; color: #166534; }

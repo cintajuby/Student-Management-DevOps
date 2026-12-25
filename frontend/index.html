@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Student Management System</h1>
+    <p class="subtitle">Manage student records using a simple full-stack application.</p>
+    <section class="panel">
+      <h2>Add Student</h2>
+      <form id="studentForm">
+        <label for="name">Student name</label>
+        <input id="name" name="name" type="text" placeholder="Enter student name" required>
+        <label for="department">Department</label>
+        <input id="department" name="department" type="text" placeholder="Enter department" required>
+        <button type="submit">Add Student</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+    <section class="panel">
+      <h2>Student Details</h2>
+      <ul id="studentList"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
