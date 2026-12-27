@@ -30,7 +30,7 @@ docker compose down
 ```
 
 ## API
-- `GET /api/health` - health check
+- `GET /api/health` - Health check
 - `GET /api/students` - list students
 - `POST /api/students` - add a student (JSON: `{"name":"Anu","department":"Computer Science"}`)
 
