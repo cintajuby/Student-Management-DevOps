@@ -5,7 +5,7 @@ A beginner-friendly full-stack application for a DevOps project.
 ## Technologies
 - Frontend: HTML, CSS and JavaScript
 - Backend: Node.js and Express
-- Containers: Docker and Docker Compose
+- Containers: docker and Docker Compose
 - CI: GitHub Actions (to be configured in the next project step)
 - Deployment target: AWS EC2 (to be configured)
 
